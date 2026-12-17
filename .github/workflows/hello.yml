@@ -1,0 +1,9 @@
+name: First workflow
+on:
+  push:
+jobs:
+  hello:
+    run-on: ubuntu-latest
+    steps:
+      -name: Print greeting
+       run: echo "Hellow from Github actions" 
