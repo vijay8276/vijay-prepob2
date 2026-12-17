@@ -6,4 +6,4 @@ jobs:
     run-on: ubuntu-latest
     steps:
       -name: Print greeting
-       run: echo "Hellow from Github actions" 
+      run: echo "Hellow from Github actions" 
